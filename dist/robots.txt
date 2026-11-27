@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Depois de definir o domínio, acrescente: Sitemap: https://SEU-DOMINIO/sitemap.xml

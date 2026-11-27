@@ -1,0 +1,8 @@
+.git/
+.aroe-crm.json
+.taste-skill/
+.taste-sheet.txt
+.vercel/
+.env
+.env.*
+*.log
